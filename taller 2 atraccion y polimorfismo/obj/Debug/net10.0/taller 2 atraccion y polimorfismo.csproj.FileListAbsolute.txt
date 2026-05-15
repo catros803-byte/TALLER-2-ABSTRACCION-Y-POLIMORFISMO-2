@@ -1,0 +1,14 @@
+D:\Documents\visualStudioProjects\taller 2 atraccion y polimorfismo\taller 2 atraccion y polimorfismo\bin\Debug\net10.0\taller 2 atraccion y polimorfismo.exe
+D:\Documents\visualStudioProjects\taller 2 atraccion y polimorfismo\taller 2 atraccion y polimorfismo\bin\Debug\net10.0\taller 2 atraccion y polimorfismo.deps.json
+D:\Documents\visualStudioProjects\taller 2 atraccion y polimorfismo\taller 2 atraccion y polimorfismo\bin\Debug\net10.0\taller 2 atraccion y polimorfismo.runtimeconfig.json
+D:\Documents\visualStudioProjects\taller 2 atraccion y polimorfismo\taller 2 atraccion y polimorfismo\bin\Debug\net10.0\taller 2 atraccion y polimorfismo.dll
+D:\Documents\visualStudioProjects\taller 2 atraccion y polimorfismo\taller 2 atraccion y polimorfismo\bin\Debug\net10.0\taller 2 atraccion y polimorfismo.pdb
+D:\Documents\visualStudioProjects\taller 2 atraccion y polimorfismo\taller 2 atraccion y polimorfismo\obj\Debug\net10.0\taller 2 atraccion y polimorfismo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Documents\visualStudioProjects\taller 2 atraccion y polimorfismo\taller 2 atraccion y polimorfismo\obj\Debug\net10.0\taller 2 atraccion y polimorfismo.AssemblyInfoInputs.cache
+D:\Documents\visualStudioProjects\taller 2 atraccion y polimorfismo\taller 2 atraccion y polimorfismo\obj\Debug\net10.0\taller 2 atraccion y polimorfismo.AssemblyInfo.cs
+D:\Documents\visualStudioProjects\taller 2 atraccion y polimorfismo\taller 2 atraccion y polimorfismo\obj\Debug\net10.0\taller 2 atraccion y polimorfismo.csproj.CoreCompileInputs.cache
+D:\Documents\visualStudioProjects\taller 2 atraccion y polimorfismo\taller 2 atraccion y polimorfismo\obj\Debug\net10.0\taller 2 atraccion y polimorfismo.dll
+D:\Documents\visualStudioProjects\taller 2 atraccion y polimorfismo\taller 2 atraccion y polimorfismo\obj\Debug\net10.0\refint\taller 2 atraccion y polimorfismo.dll
+D:\Documents\visualStudioProjects\taller 2 atraccion y polimorfismo\taller 2 atraccion y polimorfismo\obj\Debug\net10.0\taller 2 atraccion y polimorfismo.pdb
+D:\Documents\visualStudioProjects\taller 2 atraccion y polimorfismo\taller 2 atraccion y polimorfismo\obj\Debug\net10.0\taller 2 atraccion y polimorfismo.genruntimeconfig.cache
+D:\Documents\visualStudioProjects\taller 2 atraccion y polimorfismo\taller 2 atraccion y polimorfismo\obj\Debug\net10.0\ref\taller 2 atraccion y polimorfismo.dll
